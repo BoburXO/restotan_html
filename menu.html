@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegant Dining | Menu</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <h1>Elegant Dining</h1>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html" data-translate="home">Home</a></li>
+          <li><a href="menu.html" class="active" data-translate="menu">Menu</a></li>
+          <li><a href="about.html" data-translate="about">About</a></li>
+          <li><a href="gallery.html" data-translate="gallery">Gallery</a></li>
+          <li><a href="reservation.html" data-translate="reservation">Reservation</a></li>
+          <li><a href="contact.html" data-translate="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+      <div class="cart-icon">
+        <a href="cart.html">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="banner-content">
+      <h1 data-translate="ourMenu">Our Menu</h1>
+      <p data-translate="discoverCulinary">Discover our culinary creations</p>
+    </div>
+  </section>
+
+  <section class="menu-section">
+    <div class="container">
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-category="starters" data-translate="starters">Starters</button>
+        <button class="menu-tab" data-category="main" data-translate="mainDishes">Main Dishes</button>
+        <button class="menu-tab" data-category="desserts" data-translate="desserts">Desserts</button>
+        <button class="menu-tab" data-category="drinks" data-translate="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-items" id="starters">
+        <h2>Starters</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="images/starter1.jpg" alt="Cucumber Salmon Roll">
+            <div class="menu-item-info">
+              <h3 data-translate="Cucumber Salmon Roll">Cucumber Salmon Roll</h3>
+              <p data-translate="Delicate salmon and cucumber roll with herb pesto and balsamic reduction">Delicate salmon and cucumber roll with herb pesto and balsamic reduction</p>
+              <div class="menu-item-actions">
+                <span class="price">$12.99</span>
+                <button class="btn" onclick="addToCart('salmon-roll', 'Cucumber Salmon Roll', 12.99, 'images/starter1.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/starter2.jpg" alt="Smoked Salmon Plate">
+            <div class="menu-item-info">
+              <h3 data-translate="Smoked Salmon Plate">Smoked Salmon Plate</h3>
+              <p data-translate="Premium smoked salmon with fresh herbs, capers, and artisan toast points">Premium smoked salmon with fresh herbs, capers, and artisan toast points</p>
+              <div class="menu-item-actions">
+                <span class="price">$14.99</span>
+                <button class="btn" onclick="addToCart('salmon-plate', 'Smoked Salmon Plate', 14.99, 'images/starter2.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/starter3.jpg" alt="Grilled Chicken Cobb">
+            <div class="menu-item-info">
+              <h3 data-translate="Grilled Chicken Cobb">Grilled Chicken Cobb</h3>
+              <p data-translate="Grilled chicken breast with bacon, eggs, blue cheese, and fresh vegetables">Grilled chicken breast with bacon, eggs, blue cheese, and fresh vegetables</p>
+              <div class="menu-item-actions">
+                <span class="price">$13.99</span>
+                <button class="btn" onclick="addToCart('chicken-cobb', 'Grilled Chicken Cobb', 13.99, 'images/starter3.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/starter4.jpg" alt="Truffle Fries">
+            <div class="menu-item-info">
+              <h3 data-translate="Truffle Fries">Truffle Fries</h3>
+              <p data-translate="Hand-cut fries topped with caramelized mushrooms and truffle aioli">Hand-cut fries topped with caramelized mushrooms and truffle aioli</p>
+              <div class="menu-item-actions">
+                <span class="price">$9.99</span>
+                <button class="btn" onclick="addToCart('truffle-fries', 'Truffle Fries', 9.99, 'images/starter4.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-items" id="main" style="display: none;">
+        <h2>Main Dishes</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="images/main1.jpg" alt="Filet Mignon">
+            <div class="menu-item-info">
+              <h3 data-translate="Filet Mignon">Filet Mignon</h3>
+              <p data-translate="8oz center-cut filet with red wine reduction and truffle mashed potatoes">8oz center-cut filet with red wine reduction and truffle mashed potatoes</p>
+              <div class="menu-item-actions">
+                <span class="price">$36.99</span>
+                <button class="btn" onclick="addToCart('filet', 'Filet Mignon', 36.99, 'images/main1.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/main2.jpg" alt="Lobster Pasta">
+            <div class="menu-item-info">
+              <h3 data-translate="Lobster Pasta">Lobster Pasta</h3>
+              <p data-translate="Linguine with Maine lobster in a creamy garlic sauce">Linguine with Maine lobster in a creamy garlic sauce</p>
+              <div class="menu-item-actions">
+                <span class="price">$32.99</span>
+                <button class="btn" onclick="addToCart('lobster', 'Lobster Pasta', 32.99, 'images/main2.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/main3.jpg" alt="Rack of Lamb">
+            <div class="menu-item-info">
+              <h3 data-translate="Rack of Lamb">Rack of Lamb</h3>
+              <p data-translate="Herb-crusted lamb rack with mint jelly and roasted vegetables">Herb-crusted lamb rack with mint jelly and roasted vegetables</p>
+              <div class="menu-item-actions">
+                <span class="price">$34.99</span>
+                <button class="btn" onclick="addToCart('lamb', 'Rack of Lamb', 34.99, 'images/main3.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/main4.jpg" alt="Chef's Special">
+            <div class="menu-item-info">
+              <h3 data-translate="Chef's Special">Chef's Special</h3>
+              <p data-translate="Daily chef's creation featuring seasonal ingredients and innovative techniques">Daily chef's creation featuring seasonal ingredients and innovative techniques</p>
+              <div class="menu-item-actions">
+                <span class="price">$29.99</span>
+                <button class="btn" onclick="addToCart('special', 'Chef\'s Special', 29.99, 'images/main4.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-items" id="desserts" style="display: none;">
+        <h2>Desserts</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="images/dessert1.jpg" alt="Chocolate Pudding">
+            <div class="menu-item-info">
+              <h3 data-translate="Chocolate Pudding">Chocolate Pudding</h3>
+              <p data-translate="Rich chocolate pudding with caramel sauce and nut crumble topping">Rich chocolate pudding with caramel sauce and nut crumble topping</p>
+              <div class="menu-item-actions">
+                <span class="price">$9.99</span>
+                <button class="btn" onclick="addToCart('pudding', 'Chocolate Pudding', 9.99, 'images/dessert1.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/dessert2.jpg" alt="Fruit Jelly">
+            <div class="menu-item-info">
+              <h3 data-translate="Fruit Jelly">Fruit Jelly</h3>
+              <p data-translate="Refreshing fruit jelly with assorted fresh fruits and nuts">Refreshing fruit jelly with assorted fresh fruits and nuts</p>
+              <div class="menu-item-actions">
+                <span class="price">$8.99</span>
+                <button class="btn" onclick="addToCart('jelly', 'Fruit Jelly', 8.99, 'images/dessert2.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/dessert3.jpg" alt="Ice Cream Sundae">
+            <div class="menu-item-info">
+              <h3 data-translate="Ice Cream Sundae">Ice Cream Sundae</h3>
+              <p data-translate="Vanilla and chocolate ice cream with wafers and chocolate garnish">Vanilla and chocolate ice cream with wafers and chocolate garnish</p>
+              <div class="menu-item-actions">
+                <span class="price">$10.99</span>
+                <button class="btn" onclick="addToCart('sundae', 'Ice Cream Sundae', 10.99, 'images/dessert3.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/dessert1.jpg" alt="Nut Crumble Cake">
+            <div class="menu-item-info">
+              <h3 data-translate="Nut Crumble Cake">Nut Crumble Cake</h3>
+              <p data-translate="Moist cake with caramel sauce and crunchy nut topping">Moist cake with caramel sauce and crunchy nut topping</p>
+              <div class="menu-item-actions">
+                <span class="price">$9.99</span>
+                <button class="btn" onclick="addToCart('crumble', 'Nut Crumble Cake', 9.99, 'images/dessert1.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-items" id="drinks" style="display: none;">
+        <h2>Drinks</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="images/drink1.jpg" alt="Signature Cocktail">
+            <div class="menu-item-info">
+              <h3 data-translate="Signature Cocktail">Signature Cocktail</h3>
+              <p data-translate="House specialty with premium vodka, elderflower, and fresh citrus">House specialty with premium vodka, elderflower, and fresh citrus</p>
+              <div class="menu-item-actions">
+                <span class="price">$12.99</span>
+                <button class="btn" onclick="addToCart('cocktail', 'Signature Cocktail', 12.99, 'images/drink1.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/drink2.jpg" alt="Wine Selection">
+            <div class="menu-item-info">
+              <h3 data-translate="Wine Selection">Wine Selection</h3>
+              <p data-translate="Curated selection of fine wines from around the world">Curated selection of fine wines from around the world</p>
+              <div class="menu-item-actions">
+                <span class="price">$14.99</span>
+                <button class="btn" onclick="addToCart('wine', 'Wine Selection', 14.99, 'images/drink2.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/drink3.jpg" alt="Craft Beer">
+            <div class="menu-item-info">
+              <h3 data-translate="Craft Beer">Craft Beer</h3>
+              <p data-translate="Local and imported craft beers on tap and bottled">Local and imported craft beers on tap and bottled</p>
+              <div class="menu-item-actions">
+                <span class="price">$8.99</span>
+                <button class="btn" onclick="addToCart('beer', 'Craft Beer', 8.99, 'images/drink3.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="images/drink4.jpg" alt="Mocktails">
+            <div class="menu-item-info">
+              <h3 data-translate="Mocktails">Mocktails</h3>
+              <p data-translate="Refreshing non-alcoholic beverages with fresh fruits and herbs">Refreshing non-alcoholic beverages with fresh fruits and herbs</p>
+              <div class="menu-item-actions">
+                <span class="price">$6.99</span>
+                <button class="btn" onclick="addToCart('mocktail', 'Mocktails', 6.99, 'images/drink4.jpg')" data-translate="addToCart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Elegant Dining</h3>
+          <p>123 Gourmet Street<br>Foodville, FD 12345</p>
+        </div>
+        <div class="footer-section">
+          <h3>Hours</h3>
+          <p>Monday - Thursday: 11am - 10pm<br>
+             Friday - Saturday: 11am - 11pm<br>
+             Sunday: 10am - 9pm</p>
+        </div>
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>Phone: (123) 456-7890<br>
+             Email: info@elegantdining.com</p>
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-yelp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2025 Elegant Dining. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/translations.js"></script>
+</body>
+</html>

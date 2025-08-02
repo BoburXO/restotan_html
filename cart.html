@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegant Dining | Shopping Cart</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/language-switcher.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <h1>Elegant Dining</h1>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html" data-translate="home">Home</a></li>
+          <li><a href="menu.html" data-translate="menu">Menu</a></li>
+          <li><a href="about.html" data-translate="about">About</a></li>
+          <li><a href="gallery.html" data-translate="gallery">Gallery</a></li>
+          <li><a href="reservation.html" data-translate="reservation">Reservation</a></li>
+          <li><a href="contact.html" data-translate="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+      <div class="cart-icon">
+        <a href="cart.html">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+      <div class="login-btn">
+        <button id="loginBtn" data-translate="loginWithGoogle">Login with Google</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="banner-content">
+      <h1 data-translate="shoppingCart">Your Shopping Cart</h1>
+      <p data-translate="reviewItems">Review your items and checkout</p>
+    </div>
+  </section>
+
+  <section class="cart-section">
+    <div class="container">
+      <div class="cart-container">
+        <div class="cart-items" id="cartItems">
+          <!-- Cart items will be loaded here dynamically -->
+          <div class="empty-cart">
+            <i class="fas fa-shopping-cart"></i>
+            <h3>Your cart is empty</h3>
+            <p>Add some delicious items from our menu!</p>
+            <a href="menu.html" class="btn">Browse Menu</a>
+          </div>
+        </div>
+        <div class="cart-summary">
+          <h2 data-translate="orderSummary">Order Summary</h2>
+          <div class="summary-row">
+            <span data-translate="subtotal">Subtotal</span>
+            <span id="subtotal">$0.00</span>
+          </div>
+          <div class="summary-row">
+            <span data-translate="deliveryFee">Delivery Fee</span>
+            <span id="deliveryFee">$0.00</span>
+          </div>
+          <div class="summary-row promo-row">
+            <div class="promo-input">
+              <input type="text" id="promoCode" data-translate="promoCode" placeholder="Promo Code">
+              <button id="applyPromo" data-translate="apply">Apply</button>
+            </div>
+          </div>
+          <div class="summary-row discount-row" id="discountRow" style="display: none;">
+            <span data-translate="discount">Discount</span>
+            <span id="discount">-$0.00</span>
+          </div>
+          <div class="summary-row total-row">
+            <span data-translate="total">Total</span>
+            <span id="total">$0.00</span>
+          </div>
+          <div class="promo-message" id="promoMessage"></div>
+          
+          <div class="delivery-options">
+            <h3 data-translate="deliveryOptions">Delivery Options</h3>
+            <div class="delivery-option">
+              <input type="radio" id="delivery1" name="deliveryOption" value="1" data-fee="100">
+              <label for="delivery1">1 Day Delivery - $100.00</label>
+            </div>
+            <div class="delivery-option">
+              <input type="radio" id="delivery2" name="deliveryOption" value="2" data-fee="75">
+              <label for="delivery2">2 Days Delivery - $75.00</label>
+            </div>
+            <div class="delivery-option">
+              <input type="radio" id="delivery3" name="deliveryOption" value="3" data-fee="50">
+              <label for="delivery3">3 Days Delivery - $50.00</label>
+            </div>
+            <div class="delivery-option">
+              <input type="radio" id="delivery7" name="deliveryOption" value="7" data-fee="0" checked>
+              <label for="delivery7">7 Days Delivery - FREE</label>
+            </div>
+          </div>
+          
+          <div class="delivery-address">
+            <h3 data-translate="deliveryAddress">Delivery Address</h3>
+            <textarea id="deliveryAddress" placeholder="Enter your full delivery address" rows="3" required></textarea>
+          </div>
+          
+          <button class="btn checkout-btn" id="checkoutBtn" data-translate="placeOrder">Place Order</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="food-baskets">
+    <div class="container">
+      <h2 data-translate="foodBaskets">Food Baskets</h2>
+      <p>Our specially curated food baskets make perfect gifts or treats for yourself!</p>
+      <div class="baskets-grid">
+        <div class="basket-item">
+          <img src="images/basket1.jpg" alt="Gourmet Basket" class="basket-icon">
+          <h3>Gourmet Basket</h3>
+          <p>A selection of our finest cheeses, crackers, and artisanal jams.</p>
+          <div class="basket-price">$120.00</div>
+          <button class="btn" onclick="addToCart('basket1', 'Gourmet Basket', 120, 'images/basket1.jpg')" data-translate="addToCart">Add to Cart</button>
+        </div>
+        <div class="basket-item">
+          <img src="images/basket2.jpg" alt="Wine & Dine Basket" class="basket-icon">
+          <h3>Wine & Dine Basket</h3>
+          <p>Premium wine paired with chocolates and gourmet snacks.</p>
+          <div class="basket-price">$150.00</div>
+          <button class="btn" onclick="addToCart('basket2', 'Wine & Dine Basket', 150, 'images/basket2.jpg')" data-translate="addToCart">Add to Cart</button>
+        </div>
+        <div class="basket-item">
+          <img src="images/basket3.jpg" alt="Breakfast Basket" class="basket-icon">
+          <h3>Breakfast Basket</h3>
+          <p>Freshly baked pastries, premium coffee, and homemade preserves.</p>
+          <div class="basket-price">$85.00</div>
+          <button class="btn" onclick="addToCart('basket3', 'Breakfast Basket', 85, 'images/basket3.jpg')" data-translate="addToCart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Elegant Dining</h3>
+          <p data-translate="restaurantAddress">Amir Temur ko'chasi 123<br>Toshkent, O'zbekiston 100000</p>
+        </div>
+        <div class="footer-section">
+          <h3 data-translate="hours">Hours</h3>
+          <p data-translate="hoursText">Monday - Thursday: 11am - 10pm<br>
+             Friday - Saturday: 11am - 11pm<br>
+             Sunday: 10am - 9pm</p>
+        </div>
+        <div class="footer-section">
+          <h3 data-translate="contact">Contact</h3>
+          <p data-translate="restaurantPhone">Phone: +998 71 123-4567<br>
+             Email: info@elegantdining.uz</p>
+        </div>
+        <div class="footer-section">
+          <h3 data-translate="followUs">Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-yelp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p data-translate="copyright">&copy; 2025 Elegant Dining. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="orderConfirmationModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="confirmation-message">
+        <i class="fas fa-check-circle"></i>
+        <h2>Order Confirmed!</h2>
+        <p>Thank you for your order. We'll deliver your items to the specified address.</p>
+        <div id="orderConfirmationDetails"></div>
+        <button class="btn" id="closeOrderConfirmation">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/translations.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

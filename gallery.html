@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegant Dining | Gallery</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <h1>Elegant Dinings</h1>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="reservation.html">Reservation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+      <div class="login-btn">
+        <button id="loginBtn">Login with Google</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="banner-content">
+      <h1>Our Gallery</h1>
+      <p>A visual journey through our culinary creations and ambiance</p>
+    </div>
+  </section>
+
+  <section class="gallery-section">
+    <div class="container">
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+        <button class="filter-btn" data-filter="interior">Interior</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item food">
+          <img src="images/starter1.jpg" alt="Cucumber Salmon Roll">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Cucumber Salmon Roll</h3>
+              <p>Our delicate appetizer with fresh salmon</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item interior">
+          <img src="images/restaurant-interior.jpg" alt="Main Dining Area">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Main Dining Area</h3>
+              <p>Elegant and comfortable seating</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item food">
+          <img src="images/starter2.jpg" alt="Smoked Salmon Plate">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Smoked Salmon Plate</h3>
+              <p>Fresh daily selection from local fishermen</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item events">
+          <img src="images/gallery-event1.jpg" alt="Private Dinner">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Private Dinner</h3>
+              <p>Intimate setting for special occasions</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item interior">
+          <img src="images/main4.jpg" alt="Casual Dining Area">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Casual Dining Area</h3>
+              <p>Bright and comfortable atmosphere</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item food">
+          <img src="images/dessert1.jpg" alt="Chocolate Pudding">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Chocolate Pudding</h3>
+              <p>Rich dessert with caramel and nuts</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item events">
+          <img src="images/gallery-event2.jpg" alt="Wine Tasting">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Wine Tasting</h3>
+              <p>Monthly wine pairing events</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item interior">
+          <img src="images/video-thumbnail.jpg" alt="Outdoor Patio">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Evening Dining</h3>
+              <p>Elegant evening atmosphere</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item food">
+          <img src="images/starter3.jpg" alt="Grilled Chicken Cobb">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Grilled Chicken Cobb</h3>
+              <p>Fresh salad with grilled chicken</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item events">
+          <img src="images/gallery-event3.jpg" alt="Cooking Class">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Cooking Class</h3>
+              <p>Learn from our master chefs</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item interior">
+          <img src="images/gallery-interior4.jpg" alt="Private Dining Room">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Private Dining Room</h3>
+              <p>Perfect for celebrations and corporate events</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item food">
+          <img src="images/starter4.jpg" alt="Truffle Fries">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Truffle Fries</h3>
+              <p>Hand-cut fries with mushrooms and truffle aioli</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+    <div class="container">
+      <h2>Experience Elegant Dining</h2>
+      <div class="video-container">
+        <video controls poster="images/video-thumbnail.jpg">
+          <source src="videos/restaurant-tour.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <p class="video-caption">Take a virtual tour of our restaurant and kitchen</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Elegant Dining</h3>
+          <p>123 Gourmet Street<br>Foodville, FD 12345</p>
+        </div>
+        <div class="footer-section">
+          <h3>Hours</h3>
+          <p>Monday - Thursday: 11am - 10pm<br>
+             Friday - Saturday: 11am - 11pm<br>
+             Sunday: 10am - 9pm</p>
+        </div>
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>Phone: (123) 456-7890<br>
+             Email: info@elegantdining.com</p>
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-yelp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2025 Elegant Dining. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login with Google</h2>
+      <div id="googleLoginBtn" class="google-btn">
+        <div class="google-icon-wrapper">
+          <img class="google-icon" src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg"/>
+        </div>
+        <p class="btn-text"><b>Sign in with Google</b></p>
+      </div>
+      <div id="loginMessage" class="login-message"></div>
+    </div>
+  </div>
+
+  <div id="imageModal" class="modal">
+    <div class="modal-content image-modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImage" src="/placeholder.svg" alt="Gallery Image">
+      <div id="modalCaption"></div>
+    </div>
+  </div>
+
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
